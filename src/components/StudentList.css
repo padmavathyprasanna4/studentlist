@@ -1,0 +1,36 @@
+/* Student.css */
+
+body {
+  margin: 0;
+  background: #f3f3f3;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  background: white;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.card ul {
+  padding-left: 20px;
+}
+
+.card li {
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+/* Highlight students who scored more than 50 */
+.highlight {
+  color: green;
+  font-weight: bold;
+}
+
